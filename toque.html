@@ -1,0 +1,230 @@
+<!DOCTYPE html><html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Levantar Sem Medo</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest">Como levantar sem medo</script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .gradient-hero { background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%); }
+    .section-divider { height: 1px; background: linear-gradient(90deg, transparent, rgba(0,0,0,.08), transparent); }
+    .glass { background: rgba(255,255,255,.75); backdrop-filter: blur(8px); }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+  <!-- Header (sticky) -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-gray-200">
+    <div class="max-w-6xl mx-auto flex items-center justify-between px-4 py-3">
+      <div class="flex items-center gap-3">
+        <img src="https://via.placeholder.com/56" alt="Logo Levantar Sem Medo" class="w-12 h-12 rounded-full shadow" />
+        <div>
+          <h1 class="text-xl md:text-2xl font-bold">Levantar Sem Medo</h1>
+          <p class="text-xs text-gray-500 -mt-1">Força • Confiança • Superação</p>
+        </div>
+      </div>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#inicio" class="hover:text-indigo-600">Início</a>
+        <a href="#beneficios" class="hover:text-indigo-600">Benefícios</a>
+        <a href="#conteudo" class="hover:text-indigo-600">Conteúdo</a>
+        <a href="#depoimentos" class="hover:text-indigo-600">Depoimentos</a>
+        <a href="#planos" class="hover:text-indigo-600">Planos</a>
+        <a href="#faq" class="hover:text-indigo-600">FAQ</a>
+        <a href="#contato" class="bg-indigo-600 text-white px-4 py-2 rounded-xl shadow hover:bg-indigo-700">Contato</a>
+      </nav>
+      <button id="menuBtn" class="md:hidden p-2 rounded-lg border border-gray-200" aria-label="Abrir menu">
+        <i data-lucide="menu"></i>
+      </button>
+    </div>
+    <!-- Mobile menu -->
+    <div id="mobileMenu" class="md:hidden hidden border-t border-gray-200 bg-white">
+      <nav class="max-w-6xl mx-auto px-4 py-3 grid gap-3 text-sm">
+        <a href="#inicio" class="hover:text-indigo-600">Início</a>
+        <a href="#beneficios" class="hover:text-indigo-600">Benefícios</a>
+        <a href="#conteudo" class="hover:text-indigo-600">Conteúdo</a>
+        <a href="#depoimentos" class="hover:text-indigo-600">Depoimentos</a>
+        <a href="#planos" class="hover:text-indigo-600">Planos</a>
+        <a href="#faq" class="hover:text-indigo-600">FAQ</a>
+        <a href="#contato" class="bg-indigo-600 text-white px-4 py-2 rounded-xl text-center">Contato</a>
+      </nav>
+    </div>
+  </header>  <!-- Hero / Início -->  <section id="inicio" class="gradient-hero text-white">
+    <div class="max-w-6xl mx-auto px-4 py-20 md:py-28 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <p class="uppercase tracking-widest text-white/80 text-xs mb-2">PROJETO</p>
+        <h2 class="text-4xl md:text-5xl font-extrabold leading-tight">Levante sem medo e atinja seu próximo nível</h2>
+        <p class="mt-4 text-white/90 text-lg">Treinos, disciplina e mentalidade para você evoluir no esporte e na vida. Conteúdos práticos, diretos ao ponto.</p>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href="#planos" class="bg-white text-indigo-700 px-6 py-3 rounded-xl font-semibold shadow hover:bg-gray-100">Começar agora</a>
+          <a href="#beneficios" class="glass text-white px-6 py-3 rounded-xl font-semibold shadow hover:bg-white/80 hover:text-indigo-700">Ver benefícios</a>
+        </div>
+        <div class="mt-6 flex items-center gap-4 text-white/80 text-sm">
+          <div class="flex items-center gap-2"><i data-lucide="shield-check" class="w-5 h-5"></i>7 dias de garantia</div>
+          <div class="flex items-center gap-2"><i data-lucide="zap" class="w-5 h-5"></i>Acesso imediato</div>
+        </div>
+      </div>
+      <div class="relative">
+        <div class="aspect-[4/3] rounded-2xl shadow-2xl bg-white/10 ring-1 ring-white/20"></div>
+        <div class="absolute -bottom-6 -right-6 glass rounded-2xl p-4 shadow-lg hidden md:block">
+          <p class="text-sm">Plano de treino semanal + checklist de hábitos</p>
+        </div>
+      </div>
+    </div>
+  </section>  <div class="section-divider"></div>  <!-- Benefícios (similar a seção de "conteúdo criado para" do site de referência) -->  <section id="beneficios" class="max-w-6xl mx-auto px-4 py-16">
+    <h3 class="text-3xl md:text-4xl font-bold text-center text-indigo-700">Feito para quem quer evoluir</h3>
+    <p class="text-center text-gray-600 mt-2">Se você sente que pode mais, este projeto é para você.</p>
+    <div class="grid md:grid-cols-3 gap-6 mt-10">
+      <div class="bg-white p-6 rounded-2xl shadow border border-gray-100">
+        <h4 class="text-xl font-semibold mb-2 flex items-center gap-2"><i data-lucide="target" class="w-5 h-5 text-indigo-600"></i> Foco e consistência</h4>
+        <p class="text-gray-600">Estruturas simples para manter o ritmo de treinos e estudos sem travar.</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl shadow border border-gray-100">
+        <h4 class="text-xl font-semibold mb-2 flex items-center gap-2"><i data-lucide="dumbbell" class="w-5 h-5 text-indigo-600"></i> Performance física</h4>
+        <p class="text-gray-600">Metodologias para força, mobilidade e prevenção de lesões.</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl shadow border border-gray-100">
+        <h4 class="text-xl font-semibold mb-2 flex items-center gap-2"><i data-lucide="brain" class="w-5 h-5 text-indigo-600"></i> Mentalidade vencedora</h4>
+        <p class="text-gray-600">Rotinas mentais e táticas para competir sem medo.</p>
+      </div>
+    </div>
+  </section>  <div class="section-divider"></div>  <!-- O que você vai receber (similar a lista de ebooks + videoaulas) -->  <section id="conteudo" class="max-w-6xl mx-auto px-4 py-16">
+    <h3 class="text-3xl md:text-4xl font-bold text-center text-indigo-700">Você vai receber</h3>
+    <div class="grid md:grid-cols-2 gap-8 mt-10">
+      <div class="bg-white p-6 rounded-2xl shadow border">
+        <h4 class="text-xl font-semibold mb-3 flex items-center gap-2"><i data-lucide="notebook-text" class="w-5 h-5 text-indigo-600"></i> 4 Guias práticos (PDF)</h4>
+        <ul class="list-disc pl-5 text-gray-700 space-y-2">
+          <li>Plano de Treino Inicial (4 semanas)</li>
+          <li>Rotina de Mobilidade e Prevenção</li>
+          <li>Nutrição básica para rendimento</li>
+          <li>Mentalidade: competir com calma</li>
+        </ul>
+      </div>
+      <div class="bg-white p-6 rounded-2xl shadow border">
+        <h4 class="text-xl font-semibold mb-3 flex items-center gap-2"><i data-lucide="video" class="w-5 h-5 text-indigo-600"></i> +5 Videoaulas</h4>
+        <ul class="list-disc pl-5 text-gray-700 space-y-2">
+          <li>Aquecimento inteligente em 8 minutos</li>
+          <li>Força em casa com progressão</li>
+          <li>Confiança antes da competição</li>
+          <li>Respiração para foco</li>
+          <li>Rotina semanal sustentável</li>
+        </ul>
+      </div>
+    </div>
+    <div class="mt-8 grid md:grid-cols-2 gap-6">
+      <div class="bg-indigo-50 p-6 rounded-2xl border border-indigo-100">
+        <h5 class="font-semibold mb-2 flex items-center gap-2"><i data-lucide="star" class="w-5 h-5 text-indigo-600"></i> Bônus 1 — Checklists interativos</h5>
+        <p class="text-gray-700">Hábitos, hidratação, sono e revisão técnica sempre no eixo.</p>
+      </div>
+      <div class="bg-indigo-50 p-6 rounded-2xl border border-indigo-100">
+        <h5 class="font-semibold mb-2 flex items-center gap-2"><i data-lucide="users" class="w-5 h-5 text-indigo-600"></i> Bônus 2 — Comunidade</h5>
+        <p class="text-gray-700">Canal com avisos, desafios e apoio para não perder o ritmo.</p>
+      </div>
+    </div>
+  </section>  <div class="section-divider"></div>  <!-- Depoimentos (carrossel simples) -->  <section id="depoimentos" class="max-w-6xl mx-auto px-4 py-16">
+    <h3 class="text-3xl md:text-4xl font-bold text-center text-indigo-700">Quem já levantou sem medo</h3>
+    <div class="mt-10 grid md:grid-cols-3 gap-6">
+      <figure class="bg-white p-6 rounded-2xl shadow border">
+        <blockquote class="text-gray-700">“Voltei a treinar depois de uma lesão e estou mais confiante.”</blockquote>
+        <figcaption class="mt-3 text-sm text-gray-500">— Aline, 16, levantadora</figcaption>
+      </figure>
+      <figure class="bg-white p-6 rounded-2xl shadow border">
+        <blockquote class="text-gray-700">“Os checklists me deram disciplina no dia a dia.”</blockquote>
+        <figcaption class="mt-3 text-sm text-gray-500">— Marcos, 18, ponta</figcaption>
+      </figure>
+      <figure class="bg-white p-6 rounded-2xl shadow border">
+        <blockquote class="text-gray-700">“As videoaulas são curtas e práticas, sem enrolação.”</blockquote>
+        <figcaption class="mt-3 text-sm text-gray-500">— Júlia, 15, iniciante</figcaption>
+      </figure>
+    </div>
+  </section>  <div class="section-divider"></div>  <!-- Planos / Preço (similar à seção de oferta) -->  <section id="planos" class="max-w-6xl mx-auto px-4 py-16">
+    <div class="bg-white rounded-2xl shadow-xl border overflow-hidden">
+      <div class="grid md:grid-cols-2">
+        <div class="p-8 md:p-10">
+          <h3 class="text-3xl font-bold">Comece hoje</h3>
+          <p class="mt-2 text-gray-600">Acesso completo a guias, videoaulas e comunidade. Se não curtir, reembolso em 7 dias.</p>
+          <ul class="mt-6 space-y-2 text-gray-700">
+            <li class="flex items-center gap-2"><i data-lucide="check-circle2" class="w-5 h-5 text-green-600"></i> 4 Guias (PDF) + 5 videoaulas</li>
+            <li class="flex items-center gap-2"><i data-lucide="check-circle2" class="w-5 h-5 text-green-600"></i> Bônus: checklists e comunidade</li>
+            <li class="flex items-center gap-2"><i data-lucide="check-circle2" class="w-5 h-5 text-green-600"></i> Atualizações inclusas</li>
+          </ul>
+        </div>
+        <div class="p-8 md:p-10 bg-gray-50 border-t md:border-t-0 md:border-l">
+          <div class="text-center">
+            <p class="text-sm uppercase tracking-wide text-gray-500">por apenas</p>
+            <div class="mt-1 text-5xl font-extrabold">R$ 37,00</div>
+            <p class="text-gray-500 mt-1">ou 8x R$ 5,27</p>
+            <a href="#contato" class="mt-6 inline-block bg-indigo-600 text-white px-8 py-3 rounded-xl font-semibold shadow hover:bg-indigo-700">Quero começar</a>
+            <p class="mt-3 text-xs text-gray-500 flex items-center justify-center gap-2"><i data-lucide="shield-check" class="w-4 h-4"></i> Compra segura • Garantia 7 dias</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>  <div class="section-divider"></div>  <!-- FAQ / Garantia -->  <section id="faq" class="max-w-6xl mx-auto px-4 py-16">
+    <h3 class="text-3xl md:text-4xl font-bold text-center text-indigo-700">Dúvidas frequentes</h3>
+    <div class="mt-10 grid md:grid-cols-2 gap-6">
+      <details class="bg-white p-5 rounded-xl border shadow-sm">
+        <summary class="cursor-pointer font-semibold">Como recebo o acesso?</summary>
+        <p class="mt-2 text-gray-600">Enviamos por e-mail com instruções de acesso imediato após a confirmação.</p>
+      </details>
+      <details class="bg-white p-5 rounded-xl border shadow-sm">
+        <summary class="cursor-pointer font-semibold">Por quanto tempo terei acesso?</summary>
+        <p class="mt-2 text-gray-600">Acesso vitalício às atualizações deste pacote.</p>
+      </details>
+      <details class="bg-white p-5 rounded-xl border shadow-sm">
+        <summary class="cursor-pointer font-semibold">É para iniciantes?</summary>
+        <p class="mt-2 text-gray-600">Sim. Há progressões para quem está começando e trilhas para quem já treina.</p>
+      </details>
+      <details class="bg-white p-5 rounded-xl border shadow-sm">
+        <summary class="cursor-pointer font-semibold">Tem garantia?</summary>
+        <p class="mt-2 text-gray-600">Sim. Se não curtir em até 7 dias, devolvemos 100%.</p>
+      </details>
+    </div>
+  </section>  <div class="section-divider"></div>  <!-- Contato -->  <section id="contato" class="max-w-6xl mx-auto px-4 py-16">
+    <div class="grid md:grid-cols-2 gap-10 items-start">
+      <div>
+        <h3 class="text-3xl font-bold text-indigo-700">Fale comigo</h3>
+        <p class="mt-2 text-gray-600">Dúvidas, parcerias ou matrícula? Chama.</p>
+        <div class="mt-6 bg-white p-6 rounded-2xl shadow border space-y-3">
+          <p class="flex items-center gap-2"><i data-lucide="phone" class="w-5 h-5 text-indigo-600"></i><a href="tel:+5521990768215" class="text-indigo-700 hover:underline">(21) 99076-8215</a></p>
+          <p class="flex items-center gap-2"><i data-lucide="mail" class="w-5 h-5 text-indigo-600"></i><a href="mailto:samuelgomes27321@gmail.com" class="text-indigo-700 hover:underline">samuelgomes27321@gmail.com</a></p>
+          <p class="flex items-center gap-2"><i data-lucide="instagram" class="w-5 h-5 text-indigo-600"></i><a href="https://instagram.com/michaelgmsz" target="_blank" class="text-indigo-700 hover:underline">@michaelgmsz</a></p>
+        </div>
+      </div>
+      <form class="bg-white p-6 rounded-2xl shadow border grid gap-4">
+        <div class="grid md:grid-cols-2 gap-4">
+          <input type="text" placeholder="Nome" class="p-3 rounded-lg border border-gray-300" />
+          <input type="email" placeholder="E-mail" class="p-3 rounded-lg border border-gray-300" />
+        </div>
+        <input type="text" placeholder="Assunto" class="p-3 rounded-lg border border-gray-300" />
+        <textarea rows="5" placeholder="Mensagem" class="p-3 rounded-lg border border-gray-300"></textarea>
+        <button type="submit" class="bg-indigo-600 text-white py-3 rounded-lg font-semibold hover:bg-indigo-700">Enviar</button>
+      </form>
+    </div>
+  </section>  <!-- Botão WhatsApp Flutuante -->  <a href="https://wa.me/5521990768215" target="_blank" class="fixed bottom-6 right-6 bg-green-500 p-4 rounded-full shadow-lg hover:bg-green-600 transition" aria-label="Abrir WhatsApp">
+    <i data-lucide="message-circle" class="w-6 h-6 text-white"></i>
+  </a>  <!-- Footer -->  <footer class="bg-white border-t">
+    <div class="max-w-6xl mx-auto px-4 py-8 grid md:grid-cols-3 gap-6 text-sm">
+      <div>
+        <p class="font-semibold">Levantar Sem Medo</p>
+        <p class="text-gray-600 mt-2">© 2025. Todos os direitos reservados.</p>
+      </div>
+      <div>
+        <p class="font-semibold">Links</p>
+        <ul class="mt-2 space-y-1 text-gray-600">
+          <li><a href="#planos" class="hover:text-indigo-700">Planos</a></li>
+          <li><a href="#faq" class="hover:text-indigo-700">FAQ</a></li>
+          <li><a href="#contato" class="hover:text-indigo-700">Contato</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="font-semibold">Garantia</p>
+        <p class="text-gray-600 mt-2 flex items-start gap-2"><i data-lucide="shield-check" class="w-4 h-4 text-indigo-600 mt-0.5"></i>Se não curtir, 7 dias para pedir reembolso.</p>
+      </div>
+    </div>
+  </footer>  <script>
+    lucide.createIcons();
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn?.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+  </script></body>
+</html>
